@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Ali Furniture & Roofing</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/gallery.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Ali Furniture & Roofing</div>
+                <div class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="furniture.html">Furniture</a></li>
+                    <li><a href="roofing.html">Roofing</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Gallery</h1>
+        <p>Showcase of our finest furniture and roofing projects</p>
+    </section>
+
+    <!-- Filter Buttons -->
+    <section class="gallery-filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="furniture">Furniture</button>
+                <button class="filter-btn" data-filter="roofing">Roofing</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Furniture Items -->
+                <div class="gallery-item furniture reveal" data-category="furniture">
+                    <img src="images/furniture/sofa.jpg" alt="Modern Sofa">
+                    <div class="gallery-overlay">
+                        <h3>Modern Sofa Collection</h3>
+                        <p>Premium comfort and style</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item furniture reveal" data-category="furniture">
+                    <img src="images/furniture/bed.jpg" alt="Elegant Bed">
+                    <div class="gallery-overlay">
+                        <h3>Elegant Bedroom Set</h3>
+                        <p>Luxury and comfort combined</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item furniture reveal" data-category="furniture">
+                    <img src="images/furniture/table.jpg" alt="Dining Table">
+                    <div class="gallery-overlay">
+                        <h3>Modern Dining Table</h3>
+                        <p>Perfect for family gatherings</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item furniture reveal" data-category="furniture">
+                    <img src="images/furniture/wardrobe.jpg" alt="Wardrobe">
+                    <div class="gallery-overlay">
+                        <h3>Spacious Wardrobe</h3>
+                        <p>Elegant storage solution</p>
+                    </div>
+                </div>
+
+                <!-- Roofing Items -->
+                <div class="gallery-item roofing reveal" data-category="roofing">
+                    <img src="images/roofing/roof-install.jpg" alt="Roof Installation">
+                    <div class="gallery-overlay">
+                        <h3>Professional Installation</h3>
+                        <p>Expert roofing work</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item roofing reveal" data-category="roofing">
+                    <img src="images/roofing/metal-roof.jpg" alt="Metal Roofing">
+                    <div class="gallery-overlay">
+                        <h3>Metal Roofing Project</h3>
+                        <p>Modern and durable</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item roofing reveal" data-category="roofing">
+                    <img src="images/roofing/roof-sheets.jpg" alt="Roof Sheets">
+                    <div class="gallery-overlay">
+                        <h3>Quality Roofing Sheets</h3>
+                        <p>Reliable materials</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item roofing reveal" data-category="roofing">
+                    <img src="images/roofing/roof-repair.jpg" alt="Roof Repair">
+                    <div class="gallery-overlay">
+                        <h3>Repair & Maintenance</h3>
+                        <p>Professional service</p>
+                    </div>
+                </div>
+
+                <!-- Additional Furniture Items -->
+                <div class="gallery-item furniture reveal" data-category="furniture">
+                    <img src="images/furniture/sofa.jpg" alt="Luxury Sofa">
+                    <div class="gallery-overlay">
+                        <h3>Luxury Sofa Design</h3>
+                        <p>Contemporary elegance</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item furniture reveal" data-category="furniture">
+                    <img src="images/furniture/table.jpg" alt="Coffee Table">
+                    <div class="gallery-overlay">
+                        <h3>Modern Coffee Table</h3>
+                        <p>Stylish accent piece</p>
+                    </div>
+                </div>
+
+                <!-- Additional Roofing Items -->
+                <div class="gallery-item roofing reveal" data-category="roofing">
+                    <img src="images/roofing/roof-install.jpg" alt="Commercial Roof">
+                    <div class="gallery-overlay">
+                        <h3>Commercial Roofing</h3>
+                        <p>Large-scale projects</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item roofing reveal" data-category="roofing">
+                    <img src="images/roofing/metal-roof.jpg" alt="Metal Installation">
+                    <div class="gallery-overlay">
+                        <h3>Metal Installation</h3>
+                        <p>Premium quality work</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Image Lightbox -->
+    <div class="modal" id="imageModal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div id="caption"></div>
+    </div>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/971XXXXXXXXX" class="whatsapp-float" title="Chat on WhatsApp">
+        💬
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>Ali Furniture & Roofing is your one-stop solution for premium furniture and roofing services.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="furniture.html">Furniture</a></li>
+                        <li><a href="roofing.html">Roofing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>📞 +971 XXXXXXXXX</p>
+                    <p>📧 info@alifurniture.com</p>
+                    <p>📍 Dubai, UAE</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" title="Facebook">f</a>
+                        <a href="#" title="Instagram">📷</a>
+                        <a href="#" title="Twitter">𝕏</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Ali Furniture & Roofing. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>
